@@ -40,6 +40,32 @@ https://www.psaudio.com/article/cables-time-is-of-the-essence-part-2/  
 
 https://www.psaudio.com/article/cables-time-is-of-the-essence-part-3/
 
-## How To Make Them...
+## How To Make Them
 
-FIRST: determine the “Direction” of the Helix for the wire you will use - see Inside The Helix Geometry.
+FIRST: determine the “Direction” of the Helix for the wire you will use - see [Inside The Helix Geometry](https://github.com/live-sound/helix/wiki/Inside-The-Helix-Geometry).
+
+**The Single Ended IC Design... **
+
+The parts list is reasonably priced between $180 - $250 for a 3ft ( or 1 meter) pair, depending on the RCA’s and wire selected - and all other parts can be purchased from many parts providers on the web.  
+
+Granted, they are more expensive than most other DIY cables, but considering their exceptional sound quality and their ability to compete with many top of the line cables from established commercial brands, I believe this price range to be of excellent "value".  
+
+You can upgrade or downgrade these parts if you wish, but the parts listed will provide exceptional sound quality.
+
+**I use an approximate ratio of 3:1 of Neutral:Signal conductor e.g. for a 3ft Interconnect cable I use 9ft of Neutral Conductor**
+
+The quantities listed is for a single Interconnect cable i.e. one channel - **so double them for a stereo pair**
+
+* RCA Plug: KLE Innovations Absolute Harmony RCA Plugs (SOURCE: KLE Innovations or local parts sources)
+* Neutral Conductor: 9 ft of 16 gauge solid Neotech UP-OCC Solid Copper wire with Teflon insulation
+* **Signal Conductor: 2 x 3 ft of 18 gauge bare UP-OCC Solid Copper wire - My preference, with the Teflon insulation removed.**
+* OR: for a slightly more mellow presentation use 2 x 18 gauge UP-OCC solid copper with AirLok insulation from VH Audio
+* OR: 2 x 18 gauge UP-OCC solid Silver wire with AirLok insulation from VH Audio for a very detailed and smooth performance
+* WBT 4% silver solder OR Cardas Eutectic solder
+
+## Assembly of the “HELIX IMAGE DOUBLE/SINGLE” interconnect
+
+i.e. the Live conductor has two wires and he neutral conductor is a single wire 
+
+### Step 1.
+Construct the Signal conductor as indicated in 
