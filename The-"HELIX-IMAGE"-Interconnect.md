@@ -84,7 +84,9 @@ Once wound, the helix can be removed from the rod.
 
 ![](https://github.com/live-sound/helix/blob/main/img/inter-4.jpg)
 
-Space the windings over the length of the signal wire  You may need to tighten the helix by twisting it, about an inch at time, at each end to accommodate the RCA housing  
+Space the windings over the length of the signal wire  
+
+You may need to tighten the helix by twisting it, about an inch at time, at each end to accommodate the RCA housing  
 
 Place a small piece of Heat shrink tube at the end to allow the two small set screws in the housing to grip the cable.
 
