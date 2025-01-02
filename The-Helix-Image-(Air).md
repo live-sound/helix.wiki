@@ -125,5 +125,3 @@ In recognition of the superb performance achieved by applying this technique I h
 * The neutral and ground wires are unchanged from the original design
 
 **WARNING: You may be tempted to use a single tube on the speaker cables if using 2 x 16 gauge wire, but it becomes increasingly more difficult to insert the twisted conductor into the tube after about 4-5 feet**
-
-(c) Steve Reeve
