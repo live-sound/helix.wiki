@@ -93,3 +93,5 @@ Well, the choice is yours. The Helix cables will sound extremely good no matter 
 But the improvements achieved on all of my cables by winding the helix in the correct (counter clockwise) direction is the icing on the cake.
 
 Regards - Steve
+
+(c) Steve Reeve
