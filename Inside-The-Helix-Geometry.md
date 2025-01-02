@@ -12,3 +12,4 @@ Putting my photography skills to work I took the following images in an attempt 
 
 This first image (below) shows the helix being wound in (let’s call it) a clockwise direction.
 
+![](img/inside-1.jpg)
