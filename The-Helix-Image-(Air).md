@@ -97,7 +97,7 @@ This provides an additional benefit when the twisted pair conductor is placed in
 
 If desired the conductor assembly can be placed inside a cotton sleeve for improved vibration control, but it is NOT required 
 
-## So why prevent air flow?
+## Why prevent air flow?
 
 * In order to prevent the bare copper wire (or silver) from oxidizing
 * Initially some oxidation will occur and a little dullness will result
@@ -115,7 +115,7 @@ In recognition of the superb performance achieved by applying this technique I h
 
 **When this approach is used on all Helix cables the results are stunning !!!**
 
-## So In Summary
+## In Summary
 
 * Interconnect Cable Signal Wire is 2 x 18 gauge UP-OCC twisted wire inside a single Teflon Tube
 * Speaker Cable Signal wire can be either 2 x 16 gauge or 2 x 14 gauge, where each wire is in it's own Teflon tube with a gentle twist
