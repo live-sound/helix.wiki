@@ -37,7 +37,6 @@ The rest of this process depicts how to fabricate the Signal conductor for the H
 * but the same process can be applied to any HELIX IMAGE (Air) Cable
 
 **FOR the 2 x 18 gauge Interconnect SIGNAL CONDUCTOR**
-
 **AND the 2 x 16 gauge Source Power Cables LIVE CONDUCTOR**
 
 Strip the insulation from the two wires (as shown above) and twist one end tightly to hold the wires together
@@ -75,7 +74,6 @@ This seals the tube and prevents air flow and prevent oxidation of the bare wire
 ![](https://github.com/live-sound/helix/blob/main/img/air-8.jpg)
 
 FOR the 2 x 16 gauge Speaker Cable SIGNAL CONDUCTOR
-
 AND the 2 x 14 gauge (heavy duty) HD Power Cables LIVE CONDUCTOR
 
 A similar process is required, except that each of the two wires is inserted into it's own tube and then gently twisted as shown below
