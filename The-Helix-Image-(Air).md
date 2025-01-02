@@ -37,6 +37,7 @@ The rest of this process depicts how to fabricate the Signal conductor for the H
 * but the same process can be applied to any HELIX IMAGE (Air) Cable
 
 **FOR the 2 x 18 gauge Interconnect SIGNAL CONDUCTOR**
+
 **AND the 2 x 16 gauge Source Power Cables LIVE CONDUCTOR**
 
 Strip the insulation from the two wires (as shown above) and twist one end tightly to hold the wires together
