@@ -313,7 +313,7 @@ For Helix cable spec’s please see [Its More Than Just Numbers - Isn't It?](htt
 
 ![](https://github.com/live-sound/helix/blob/main/img/thumbs-up.jpg)
 
-**Give them a try - and - Enjoy The Music! **
+**Give them a try - and - Enjoy The Music!**
 
 ## Other Helix Geometry Adaptions
 
