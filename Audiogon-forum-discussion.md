@@ -1,5 +1,7 @@
 This document summarizes practical information shared in the Audiogon forum thread regarding the DIY Helix Geometry cable design, initially focusing on converting Duelund cables but expanding to various builds. The design originates from user **williewonka**. *Note: williewonka's original website `image99.net` is down due to cost, but PDF build instructions are now available via links in this new thread: `https://forum.audiogon.com/discussions/diy-helix-geometry-cabling`*
 
+Summary is done by Google Gemini 2.5 Pro
+
 **Core Concept (Original Conversion by @wig):**
 
 *   **Starting Point:** Duelund interconnect with KLE connectors.
